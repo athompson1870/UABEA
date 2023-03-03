@@ -203,7 +203,7 @@ namespace TextAssetPlugin
 
             sfd.Title = "Save text file";
             sfd.Filters = new List<FileDialogFilter>() {
-                new FileDialogFilter() { Name = "TXT file", Extensions = new List<string>() { "txt" } },
+                new FileDialogFilter() { Name = "Text file", Extensions = new List<string>() { "txt" } },
                 new FileDialogFilter() { Name = "All types (*.*)", Extensions = new List<string>() { "*.*" } }
             };
 
